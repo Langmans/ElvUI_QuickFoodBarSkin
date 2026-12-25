@@ -1,0 +1,16 @@
+package-as: ElvUI_QuickFoodBarSkin
+
+# tests/libs.lua reads this block and fetches the same tags into Libs/ for the tests, so tests and
+# release always run the same library. LibStub comes with ElvUI, which the addon requires.
+externals:
+  # The shadows a player has in Eltruism or WindTools.
+  Libs/LibElvLook-1.0:
+    url: https://github.com/Langmans/LibElvLook-1.0.git
+    tag: 1
+
+ignore:
+  - annotations
+  - coverage
+  - tests
+  - elvui_quickfoodbarskin-dev-1.rockspec
+  - stylua.toml
